@@ -1,0 +1,74 @@
+/* Nexora Partners - Corporate Theme */
+*{box-sizing:border-box}
+:root{
+  --navy:#002147;
+  --navy-700:#003366;
+  --gold:#d4af37;
+  --text:#343a40;
+  --muted:#6c757d;
+  --bg:#f7f8fa;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.7;
+}
+/* Navbar */
+.navbar{
+  position:sticky; top:0; z-index:1000;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 28px; background:var(--navy); color:#fff;
+  box-shadow:0 6px 12px rgba(0,0,0,.08);
+}
+.brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:#fff;}
+.brand img{height:36px; width:36px}
+.brand span{font-weight:600; letter-spacing:.3px}
+.nav-links a{
+  color:#fff; text-decoration:none; margin-left:22px; font-weight:500; opacity:.9; transition:.2s;
+}
+.nav-links a:hover{opacity:1; color:var(--gold)}
+/* Hero */
+.hero{
+  min-height:82vh; display:grid; place-items:center;
+  background:linear-gradient(rgba(0,33,71,.65), rgba(0,33,71,.75)),
+    url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  color:#fff; text-align:center; padding:80px 20px;
+}
+.hero h1{font-size:clamp(32px,5vw,56px); margin:0 0 10px; font-weight:700}
+.hero p{font-size:clamp(16px,2.2vw,20px); opacity:.95; margin:0 0 22px}
+.cta{background:var(--gold); color:var(--navy); border:none; padding:14px 24px; font-weight:700; border-radius:10px; cursor:pointer; transition:.2s}
+.cta:hover{filter:brightness(.95)}
+/* Sections */
+.section{max-width:1100px; margin:0 auto; padding:64px 20px}
+.section h2{color:var(--navy); text-align:center; margin:0 0 12px; font-size:clamp(24px,3.2vw,34px)}
+.section .sub{color:var(--muted); text-align:center; margin-bottom:32px}
+/* Grid Cards */
+.grid{display:grid; gap:22px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#fff; border-radius:14px; padding:22px; box-shadow:0 8px 22px rgba(0,0,0,.06); transition:transform .22s ease}
+.card:hover{transform:translateY(-4px)}
+.card h3{color:var(--gold); margin-top:0}
+/* About block */
+.about{display:grid; gap:28px; grid-template-columns:1.3fr 1fr; align-items:center}
+.about img{width:100%; border-radius:14px; box-shadow:0 8px 22px rgba(0,0,0,.08)}
+@media (max-width:900px){.about{grid-template-columns:1fr}}
+
+/* Contact */
+.form{
+  background:#fff; padding:24px; border-radius:14px; 
+  box-shadow:0 8px 22px rgba(0,0,0,.06);
+  max-width:760px; margin:0 auto;
+}
+.input{width:100%; padding:12px 14px; margin-top:12px; border:1px solid #e5e7eb; border-radius:10px; font:inherit}
+textarea.input{min-height:140px; resize:vertical}
+.btn{margin-top:14px; width:100%; background:var(--navy); color:#fff; border:none; padding:12px 16px; font-weight:700; border-radius:10px; cursor:pointer}
+.btn:hover{background:var(--navy-700)}
+/* Footer */
+footer{background:var(--navy); color:#fff; text-align:center; padding:18px; margin-top:40px}
+footer a{color:#fff; opacity:.9}
+footer a:hover{opacity:1}
+/* Subtle fade */
+.reveal{opacity:0; transform:translateY(16px); transition:.6s}
+.reveal.visible{opacity:1; transform:none}
